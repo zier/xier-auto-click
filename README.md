@@ -2,6 +2,8 @@
 
 A Windows automation tool that monitors a screen region and auto-clicks on-screen buttons using image matching.
 
+![Demo](assets/demo.gif)
+
 ---
 
 ## Features
