@@ -1,0 +1,19 @@
+# PyInstaller build output
+build/
+dist/
+*.spec
+
+# User config (contains personal screen coordinates)
+quest_btn_config.json
+
+# Captured button templates (user-specific)
+btn_templates/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# IDE
+.vscode/
+.idea/
